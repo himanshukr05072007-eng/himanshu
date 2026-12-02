@@ -20,3 +20,5 @@ for index,(name , score) in enumerate(zip(student , marks),start=1):
     print("total",total)
     print("percentage",percentage)
     print("status",status)
+
+    print("himanshu")
