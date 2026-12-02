@@ -23,4 +23,4 @@ for index,(name , score) in enumerate(zip(student , marks),start=1):
 
     print("himanshu")
 
-    print("hello git hub")
+    print("hello git hub updated succesfully")
