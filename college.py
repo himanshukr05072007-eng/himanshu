@@ -1,6 +1,7 @@
 class person:
     def details(self):
         print("===========welcome in IES college of technology===================")
+        print("==============let's do someting crazy=============")
 
 class student(person):
     def details(self):
