@@ -36,6 +36,7 @@ class student(person):
              division = "fail"
 
         print("===========WELCOME IN IES COLLEGE OF TECHNOLOGY==================")
+        print("==============let's do someting crazy=============")
 
         print("\n-----------STUDNET DETAILS------------")
         print("name",name)
